@@ -1,0 +1,22 @@
+# ScamSense 本地測試資料庫（PostgreSQL + pgvector）
+# 用法：
+#   啟動：docker compose up -d      （首次啟動會自動建好 4 張表）
+#   關閉：docker compose down        （資料保留）
+#   清空重來：docker compose down -v （連資料一起刪除）
+
+services:
+  db:
+    image: pgvector/pgvector:pg16     # 已內建 pgvector 的官方映像檔
+    container_name: scamsense-pg
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: test1234     # 本地測試用密碼，正式環境請改掉
+      POSTGRES_DB: scamsense
+    ports:
+      - "5432:5432"                   # 對外開放 5432，本機程式用此埠連線
+    volumes:
+      - pgdata:/var/lib/postgresql/data          # 資料持久化（關掉容器資料不會消失）
+      - ./schema:/docker-entrypoint-initdb.d      # 首次啟動自動執行 schema 建表
+
+volumes:
+  pgdata:

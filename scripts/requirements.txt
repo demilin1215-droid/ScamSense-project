@@ -1,0 +1,17 @@
+# ScamSense 後端套件清單
+# 安裝：pip install -r requirements.txt
+
+# --- 資料庫 ---
+psycopg2-binary       # 連 PostgreSQL
+pgvector              # 在 Python 寫入/讀取 vector 欄位
+
+# --- 抓取與設定 ---
+requests              # 打 Cofacts GraphQL / 一般 HTTP
+python-dotenv         # 讀 .env 環境變數
+
+# --- AI / 向量 ---
+google-generativeai   # Gemini text-embedding
+
+# --- 後端 API ---
+fastapi               # 查詢 API 框架
+uvicorn               # 啟動 FastAPI 的伺服器

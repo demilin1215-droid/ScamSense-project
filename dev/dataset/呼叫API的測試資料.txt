@@ -1,0 +1,10 @@
+https://165.npa.gov.tw/#/
+https://data.gov.tw/dataset/176455
+
+
+-- GSB測試資料:
+https://testsafebrowsing.appspot.com/s/malware.html
+
+-- cofacts真的假的測試資料: 
+https://cofacts.tw/article/1scnpmmevcgn5
+https://cofacts.tw/article/pi0s7om5o84r

@@ -1,0 +1,22 @@
+# --- 機密：連線密碼、API 金鑰 ---
+.env
+*.env
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- 資料庫 ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- 編輯器 / 系統 ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
